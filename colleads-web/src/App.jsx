@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Database, ShieldAlert, ArrowLeft, ArrowRight, RefreshCw, Cpu } from 'lucide-react';
+import { Database, ShieldAlert, ArrowLeft, ArrowRight, RefreshCw, Cpu, Github, Globe } from 'lucide-react';
 import { BrandSelector } from './components/BrandSelector';
 import { FileDropzone } from './components/FileDropzone';
 import { ProcessingButton } from './components/ProcessingButton';
@@ -242,6 +242,39 @@ function App() {
 
         </div>
       </main>
+
+      {/* Cinematic Glassmorphic Watermark Footer */}
+      <footer className="mt-20 border-t border-slate-900 bg-slate-950/40 backdrop-blur-md py-8 relative">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center space-x-2 text-xs text-slate-500 font-semibold uppercase tracking-wider">
+            <span>© 2026 ColLeads Optimizer</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span>All rights reserved</span>
+          </div>
+
+          <div className="flex items-center space-x-4">
+            <a 
+              href="https://github.com/edav404" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center space-x-2 px-3 py-1.5 rounded-xl bg-slate-900/50 hover:bg-slate-800/80 border border-slate-800/80 hover:border-slate-700/60 text-slate-400 hover:text-slate-200 transition-all duration-300 shadow-sm"
+            >
+              <Github className="w-4 h-4 text-emerald-400/80 hover:text-emerald-400 transition-colors" />
+              <span className="text-xs font-bold font-display">@edav404</span>
+            </a>
+            
+            <a 
+              href="https://edav.com.co" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex items-center space-x-2 px-3 py-1.5 rounded-xl bg-slate-900/50 hover:bg-slate-800/80 border border-slate-800/80 hover:border-slate-700/60 text-slate-400 hover:text-slate-200 transition-all duration-300 shadow-sm"
+            >
+              <Globe className="w-4 h-4 text-emerald-400/80 hover:text-emerald-400 transition-colors" />
+              <span className="text-xs font-bold font-display">edav.com.co</span>
+            </a>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
