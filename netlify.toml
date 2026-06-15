@@ -1,0 +1,15 @@
+[build]
+  # Carpeta base donde está la aplicación de React
+  base = "colleads-web"
+  
+  # Comando para compilar la aplicación para producción
+  command = "npm run build"
+  
+  # Carpeta que contiene los archivos finales generados por Vite (relativa a "base")
+  publish = "dist"
+
+[[redirects]]
+  # Configuración para permitir rutas del lado del cliente en React (SPA)
+  from = "/*"
+  to = "/index.html"
+  status = 200
